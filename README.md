@@ -275,7 +275,8 @@ Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más det
 ## 👨‍💻 Autor
 
 **Skull**
-- GitHub: [@skull](https://github.com/skull)
+- GitHub: [@skull](https://github.com/SkuuIll
+  )
 
 ## 🙏 Agradecimientos
 
